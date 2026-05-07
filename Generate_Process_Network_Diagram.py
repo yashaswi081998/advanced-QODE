@@ -1,7 +1,7 @@
 import io
 import pandas as pd
 #df = pd.read_excel(io.BytesIO('Sample-QODE-Questionnaire.xlsm'))
-df = pd.read_excel('QODE-Questionnaire.xlsm', sheet_name="Q_Stories")
+df = pd.read_excel('sample_questions.xlsm', sheet_name="Q_Stories")
 
 
 from skimage import io
@@ -307,7 +307,7 @@ class Process_Diagram:
      
     def create_network_diagram(self):
         #df = io.BytesIO(uploaded['Sample-QODE-Questionnaire.xlsm'])
-        df = 'QODE-Questionnaire.xlsm'
+        df = 'sample_questions.xlsm' #'QODE-Questionnaire.xlsm'
         data_read = pd.read_excel(df, sheet_name="Q_Stories", header=3)[2:]
         #Let us Create an object 
         logger=logging.getLogger() 
